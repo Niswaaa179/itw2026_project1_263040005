@@ -125,6 +125,21 @@ body {
     animation-delay: 1s;
 }
 
+.about-img-home {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    height: 200px;
+    margin: 20px auto;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 2px solid #ff4fa3;
+    box-shadow: 0 0 18px rgba(255, 79, 163, 0.82),
+                0 0 42px rgba(176, 75, 255, 0.52),
+                inset 0 0 24px rgba(255, 61, 154, 0.2);
+}
+
 /* SOCIAL MEDIA */
 .home-sci {
     display: flex;

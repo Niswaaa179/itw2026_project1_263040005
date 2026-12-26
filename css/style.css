@@ -11,8 +11,8 @@
     --accent: #4d9cff;
     --accent-soft: #83baff;
 
-    --text-primary: #f1e0f1;
-    --text-secondary: #c4e3ec;
+    --text-primary: #fff89a;
+    --text-secondary: #f7f3e0;
     --text-muted: #a7b8d1;
 
     --border-color: rgba(131, 186, 255, 0.16);
@@ -250,14 +250,21 @@ header {
 }
 
 .section-heading h2 {
-    font-size: clamp(25px, 3vw, 34px);
+    font-size: clamp(30px, 3vw, 34px);
     margin: 8px 0;
     font-family: var(--font-title);
+    text-align: center;
+    text-shadow:#fff89a 0px 0px 40px, #ffdf7e 0px 0px 10px;
 }
 
 .section-heading p {
     color: var(--text-secondary);
     font-size: 13px;
+}
+
+.niswa-cerah {
+    color: #faffb2;
+    text-shadow:black 5px 7px 5px, yellow 2px 2px 5px;
 }
 
 /*style untuk bagian About */
@@ -267,18 +274,64 @@ header {
 
 .about-content {
     display: grid;
-    grid-template-columns: 0.4fr 1.6fr;
+    grid-template-columns: 1fr;
     gap: 40px;
-
     padding: 35px;
-
     background-color: var(--bg-card);
     border: 1px solid var(--border-color);
     border-radius: 15px;
 }
 
-.about-text p {
+.about-text{
     color: var(--text-secondary);
-    font-size: 14px;
+    font-size: 17px;
     margin-bottom: 15px;
+    text-align: justify;
 }
+
+/*style untuk bagian Skill*/
+.skills {
+    background-color: var(--bg-secondary);
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.skill-card {
+    padding: 25px;
+
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+
+    transition: 300ms ease;
+}
+
+.skill-card:hover {
+    background-color: var(--bg-card-hover);
+    border-color: var(--accent);
+    transform: translateY(-6px);
+}
+
+.skill-number {
+    display: block;
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.skill-card h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.skill-card p {
+    color: var(--text-secondary);
+    font-size: 12px;
+}
+
+

@@ -4,7 +4,7 @@
 /* Menseragamkan Variabel CSS agar konsisten*/
 :root{
  --bg-primary: #081426;
-    --bg-secondary: #0d1d34;
+    --bg-secondary: #0f1f35;
     --bg-card: #11243e;
     --bg-card-hover: #172d4b;
 
@@ -155,10 +155,6 @@ header {
     animation: fadeUp 800ms ease;
 }
 
-.menu-content {
-    pading-top: 0;
-}
-
 .menu-content h2 {
     font-size: clamp(30px, 5vw, 52px);
     line-height: 1.2;
@@ -280,13 +276,24 @@ header {
     background-color: var(--bg-card);
     border: 1px solid var(--border-color);
     border-radius: 15px;
+     /* Shadow */
+    box-shadow: 0 2px 5px #fcfc71;
+
+    /* Transisi */
+    transition: 300ms ease;
 }
+
 
 .about-text{
     color: var(--text-secondary);
     font-size: 17px;
     margin-bottom: 15px;
     text-align: justify;
+}
+
+.about-content:hover {
+    box-shadow: 2px 15px 20px pink;
+    transform: translateY(-5px);
 }
 
 /*style untuk bagian Skill*/
@@ -309,7 +316,6 @@ header {
 
     transition: 300ms ease;
 }
-
 .skill-card:hover {
     background-color: var(--bg-card-hover);
     border-color: var(--accent);

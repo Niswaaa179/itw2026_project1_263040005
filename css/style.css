@@ -122,7 +122,6 @@ header {
     align-items: center;
     flex-wrap: wrap;
     gap: 22px;
-
     list-style: none;
 }
 
@@ -181,17 +180,12 @@ header {
     display: inline-flex;
     align-items: center;
     gap: 15px;
-
     padding: 13px 22px;
-
     background-color: var(--accent);
     color: #081426;
-
     border-radius: 7px;
-
     font-size: 13px;
     font-weight: 700;
-
     transition: 250ms ease;
 }
 
@@ -213,25 +207,20 @@ header {
 .image-frame {
     width: 280px;
     height: 350px;
-
     margin: auto;
     padding: 10px;
-
     background: linear-gradient(
         145deg,
         var(--accent),
         var(--bg-card)
     );
-
     border-radius: 140px 140px 25px 25px;
 }
 
 .image-frame img {
     width: 100%;
     height: 100%;
-
     object-fit: cover;
-
     border-radius: 135px 135px 20px 20px;
 }
 
@@ -309,11 +298,9 @@ header {
 
 .skill-card {
     padding: 25px;
-
     background-color: var(--bg-card);
     border: 1px solid var(--border-color);
     border-radius: 12px;
-
     transition: 300ms ease;
 }
 .skill-card:hover {
@@ -359,38 +346,27 @@ header {
     box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
 }
 
-
 /* KOTAK GAMBAR */
-
 .project-image {
     display: block;
-
     width: 100%;
     height: 180px;
-
     margin-bottom: 20px;
     padding: 8px;
-
     background-color: var(--bg-primary);
     border: 1px solid var(--border-color);
     border-radius: 10px;
-
     overflow: hidden;
     cursor: pointer;
 }
 
-
 /* GAMBAR PREVIEW */
-
 .project-image img {
     width: 100%;
     height: 100%;
-
     object-fit: cover;
     object-position: top center;
-
     border-radius: 6px;
-
     transition: 300ms ease;
 }
 
@@ -401,21 +377,17 @@ header {
 
 
 /* JUDUL PROJECT */
-
 .project-card h3 {
     color: var(--text-primary);
     font-size: 17px;
     margin-bottom: 10px;
 }
 
-
 /* DESKRIPSI PROJECT */
-
 .project-card p {
     color: var(--text-secondary);
     font-size: 12px;
     line-height: 1.8;
-
     margin-bottom: 20px;
 }
 
@@ -426,16 +398,13 @@ header {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-
     padding: 10px 15px;
-
     font-size: 11px;
 }
 
 /*RESPONSIVE PROJECTS*/
 
 @media (max-width: 900px) {
-
     .projects ul {
         grid-template-columns: repeat(2, 1fr);
     }
@@ -443,7 +412,6 @@ header {
 }
 
 @media (max-width: 600px) {
-
     .projects ul {
         grid-template-columns: 1fr;
     }

@@ -142,8 +142,7 @@ header {
     grid-template-columns: 1.3fr 0.7fr;
     align-items: start;
     gap: 50px;
-    min-height: 580px;
-    padding: 30px 8% 75px;
+    padding: 30px 8% 35px;
     background:
         radial-gradient(
             circle at 85% 40%,
@@ -205,10 +204,10 @@ header {
 }
 
 .image-frame {
-    width: 280px;
-    height: 350px;
+    width: 300px;
+    height: 300px;
     margin: auto;
-    padding: 10px;
+    padding: 0px;
     background: linear-gradient(
         145deg,
         var(--accent),
@@ -228,6 +227,10 @@ header {
 .section {
     padding: 75px 8%;
     margin-bottom: 15px;
+}
+
+#tentang {
+    padding-top: 40px;
 }
 
 .section-heading {
@@ -420,4 +423,99 @@ header {
         height: 200px;
     }
 
+}
+
+/*style untuk kontak */
+#kontak {
+    padding: 75px 8%;
+}
+
+.contact {
+    display: grid;
+    grid-template-columns: 1.4fr 0.6fr;
+    gap: 40px;
+    padding: 35px;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 15px;
+    box-shadow: 0 2px 5px #fcfc71;
+    transition: 300ms ease;
+}
+
+.contact:hover {
+    box-shadow: 2px 15px 20px pink;
+    transform: translateY(-5px);
+}
+
+.contact h3 {
+    font-size: 20px;
+    margin-bottom: 18px;
+}
+
+.contact table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 12px;
+}
+
+.contact td {
+    padding: 6px 4px;
+    vertical-align: top;
+}
+
+.contact td:first-child {
+    width: 75px;
+    font-weight: bold;
+    font-size: 14px;
+    padding-top: 12px;
+}
+
+.contact input,
+.contact textarea {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.contact textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.socialmedia {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.socialmedia h3 {
+    margin-bottom: 6px;
+}
+
+.btn-sosmed {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+}
+
+.btn-sosmed img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
+@media (max-width: 700px) {
+    #kontak {
+        padding: 60px 5%;
+    }
+
+    .contact {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 25px;
+    }
 }

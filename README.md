@@ -5,7 +5,7 @@
 - Nama  : Fitria Niswatul Fadilah
 - NIM   : 263040041
 - Kelas : A
-- Live  : https://github.io/Niswaaa179/itw2026_project1_263040005/
+- Live  : https://niswaaa179.github.io/itw2026_project1_263040005/
 
 ## Deskripsi
 Website ini berisi portofolio Saya, yang saya buat untuk memenuhi tugas mata kuliah Internet dan Teknologi Web, yang diampu oleh dosen Bapa Sandhika Galih, ST., MT.,

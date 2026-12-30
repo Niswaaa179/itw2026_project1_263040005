@@ -138,11 +138,6 @@ header {
     color: var(--accent);
 }
 
-.nav-toggle {
-    display: none;
-}
-
-
 /* Style bagian Home*/
 
 .menu {
@@ -248,9 +243,7 @@ header {
 
 .niswa-cerah {
     color: #faffb2;
-    text-shadow:
-        black 5px 7px 5px,
-        yellow 2px 2px 5px;
+    text-shadow:black 5px 7px 5px,yellow 2px 2px 5px;
     font-family: var(--font-logo);
 }
 
@@ -280,7 +273,6 @@ header {
     box-shadow: 2px 15px 20px pink;
     transform: translateY(-5px);
 }
-
 
 /* Style untuk bagian skill gua */
 .skills-grid {
@@ -384,7 +376,6 @@ header {
     margin-bottom: 20px;
 }
 
-
 /* Project GitHub Button */
 
 .project-card .btn {
@@ -397,10 +388,10 @@ header {
 
 
 /* Style bagian contac*/
-#kontak {
+
+.contact {
     padding: 75px 8%;
 }
-
 .contact {
     display: grid;
     grid-template-columns: 1.4fr 0.6fr;
@@ -560,41 +551,6 @@ footer {
 
     .logo {
         grid-area: brand;
-    }
-
-    .nav-toggle {
-        grid-area: toggle;
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
-        gap: 5px;
-        width: 42px;
-        height: 42px;
-        padding: 10px;
-        border: 1px solid var(--border-color);
-        border-radius: 8px;
-        background-color: var(--bg-card);
-        cursor: pointer;
-    }
-
-    .nav-toggle span {
-        display: block;
-        width: 20px;
-        height: 2px;
-        background-color: var(--text-secondary);
-        transition: transform 200ms ease, opacity 200ms ease;
-    }
-
-    .header.menu-open .nav-toggle span:first-child {
-        transform: translateY(7px) rotate(45deg);
-    }
-
-    .header.menu-open .nav-toggle span:nth-child(2) {
-        opacity: 0;
-    }
-
-    .header.menu-open .nav-toggle span:last-child {
-        transform: translateY(-7px) rotate(-45deg);
     }
 }
 
